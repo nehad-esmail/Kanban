@@ -1,0 +1,13 @@
+{
+  "name": "kanban-task-manager",
+  "version": "1.0.0",
+  "description": "A simple Kanban Task Manager built with TypeScript",
+  "scripts": {
+    "build": "tsc && npx tailwindcss -i ./src/css/style.css -o ./dist/style.css --minify",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3"
+  }
+}
